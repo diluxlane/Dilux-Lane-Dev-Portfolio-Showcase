@@ -1,10 +1,10 @@
-# DILUX LANE
+# DILUX LANE — SYSTEMS
 
-### Build. Review. Learn.
+### Build. Explore. Evolve.
 
-A developer portfolio with an AI-assisted engineering workflow, adapted and presented by Zyberlane.
+An AI-native technology portfolio exploring software, intelligent systems and creative engineering. Adapted and presented by Zyberlane.
 
-[Live Experience](https://dilux-lane-dev-portfolio.vercel.app/) ·
+[Live Experience](https://dilux-lane-systems-portfolio-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
  
@@ -15,13 +15,13 @@ A developer portfolio with an AI-assisted engineering workflow, adapted and pres
 
 ## Overview
 
-Dilux Lane Dev Portfolio presents selected software projects, case studies and the AI-assisted workflow behind Zyberlane. It uses an animated opening, a hero-to-sidebar transition and liquid WebGL effects, and it separates client work, prototypes and concepts from released products.
+DILUX LANE — SYSTEMS presents selected software projects, case studies and the AI-assisted workflow behind Zyberlane. It uses an animated opening, a hero-to-sidebar transition and liquid WebGL effects, and it separates client work, prototypes and concepts from released products.
 
 ## Project Details
 
 | | |
 |---|---|
-| Project | Dilux Lane Developer Portfolio |
+| Project | DILUX LANE — SYSTEMS |
 | Category | Personal developer portfolio |
 | Type | Personal adaptation of a permitted design reference |
 | Adapted by | Dilux Lane / Zyberlane |
